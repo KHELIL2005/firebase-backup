@@ -1,0 +1,15 @@
+{
+  "name": "firebase-backup",
+  "version": "1.0.0",
+  "description": "Automatic Firestore Backup",
+  "main": "backups.js",
+  "scripts": {
+    "start": "node backups.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "firebase-admin": "^11.0.0",
+    "node-cron": "^3.0.0"
+  }
+}
